@@ -1,0 +1,121 @@
+{
+  "theme_and_archetype": {
+    "theme": "Light",
+    "archetype": "1 (Organic & Earthy)",
+    "reasoning": "As a sustainability and research-focused nonprofit, the design must communicate trust, groundness, and connection to nature. A light theme with an earthy, matte palette avoids the 'clinical' or 'tech-bro' vibe and instead focuses on warmth and organic growth."
+  },
+  "typography": {
+    "instructions": "Do NOT use Inter or generic sans for headings. Apply fluid clamp scaling for large typography to be responsive.",
+    "fonts": {
+      "headings": "Cormorant Garamond",
+      "body": "Manrope"
+    },
+    "hierarchy": {
+      "h1_hero": "text-5xl sm:text-6xl+ tracking-tighter leading-none font-medium",
+      "h2_section": "text-3xl sm:text-4xl tracking-tight font-medium",
+      "h3_card": "text-xl sm:text-2xl font-semibold",
+      "body": "text-base leading-relaxed",
+      "overline": "text-sm uppercase tracking-[0.2em] font-semibold text-muted-foreground"
+    },
+    "imports": [
+      "@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap');"
+    ]
+  },
+  "color_palette": {
+    "instructions": "Override the default Shadcn variables in index.css. Do NOT use pure white/black. Tint grays warmly. Ensure 4.5:1 text contrast minimum.",
+    "css_variables_light": {
+      "--background": "40 29% 96%",
+      "--foreground": "0 0% 10%",
+      "--card": "39 30% 98%",
+      "--card-foreground": "0 0% 12%",
+      "--popover": "40 29% 96%",
+      "--popover-foreground": "0 0% 10%",
+      "--primary": "106 23% 33%",
+      "--primary-foreground": "0 0% 100%",
+      "--secondary": "11 41% 58%",
+      "--secondary-foreground": "0 0% 100%",
+      "--muted": "39 28% 89%",
+      "--muted-foreground": "0 0% 35%",
+      "--accent": "39 25% 91%",
+      "--accent-foreground": "106 23% 33%",
+      "--border": "39 28% 84%",
+      "--input": "39 28% 84%",
+      "--ring": "106 23% 33%"
+    }
+  },
+  "layout_and_spacing": {
+    "grid_strategy": "The 'Tetris' Bento Grid (Mode A). Use highly asymmetrical spans, e.g., mix col-span-8 and col-span-4 to create tension. DO NOT center-align everything.",
+    "spacing_scale": "Use generous padding: py-24 or py-32 for sections to give breathing room. Container internal padding must be at least p-8.",
+    "alignment": "Optical alignment over geometrical. Left-align dense paragraphs and metrics. Hero section can use bold left-alignment with asymmetrical image overlapping.",
+    "image_constraints": "Images on mobile MUST NOT exceed max-h-[80vh]."
+  },
+  "surface_strategies": {
+    "cards": "Subtle Neumorphism. Use flat backgrounds (matching parent or slightly lighter) with 1px border (border-black/5) and very soft ambient shadow on hover.",
+    "header": "Crystal Glassmorphism: backdrop-blur-xl bg-background/80 with a 1px delicate inner stroke on the bottom. Never fully transparent.",
+    "footer": "Contrast shift: Since the site is light, make the footer dark moss green (bg-primary text-primary-foreground). Use massive space (py-24)."
+  },
+  "animation_and_interactions": {
+    "scrolling": "MANDATORY: Install and configure 'lenis' for smooth scrolling momentum.",
+    "microinteractions": "Hover states must lighten primary colors (e.g., hover:bg-primary/90) and slightly lift cards (-translate-y-1).",
+    "framer_motion": "Use stagger transitions for grids. Grid elements MUST be direct children of the motion.div wrapper."
+  },
+  "components_and_libraries": {
+    "icons": "Use 'lucide-react' (default installed) for all UI adornments. Emphasize light stroke widths.",
+    "forms": "Use Shadcn components. Never use native raw inputs. Heavily restyle inputs to match the organic earthy theme (soft rounded corners, border-muted).",
+    "navigation": "Main landing page with smooth-scroll overview cards + dedicated routes. Desktop nav MUST be visible links, no hamburger on desktop.",
+    "charts": "If visualizing impact data, use Recharts via Shadcn with the earthy color palette, no harsh neons.",
+    "dependencies_to_install": [
+      "lenis",
+      "framer-motion"
+    ]
+  },
+  "testing_attributes": {
+    "instructions": "All interactive and key informational elements MUST include a data-testid attribute.",
+    "convention": "kebab-case, role-based. E.g., data-testid='contact-submit-button', data-testid='hero-cta-link'."
+  },
+  "media_and_images": {
+    "instructions": "Use ONLY these images. Do NOT use placeholder services (e.g., via.placeholder.com). Add an overlay of bg-black/20 if using images as backgrounds for text contrast.",
+    "images": {
+      "logo": {
+        "url": "https://images.unsplash.com/photo-1654277041218-84424c78f0ae?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwyfHxjb21wYW55JTIwbG9nbyUyMHN5bWJvbHxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract organizational logo"
+      },
+      "hero_background": {
+        "url": "https://images.unsplash.com/photo-1697782590575-419b95a52325?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMGFncmljdWx0dXJlJTIwZmllbGR8ZW58MHx8fHwxNzc3NjQxNzI4fDA&ixlib=rb-4.1.0&q=85",
+        "description": "Lush green sustainable agriculture field"
+      },
+      "about_texture": {
+        "url": "https://images.unsplash.com/photo-1758702114010-dfb422534498?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxuYXR1cmUlMjByb290cyUyMHNvaWwlMjBtYWNyb3xlbnwwfHx8fDE3Nzc2NDE3Mjh8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Macro of roots in soil, conveying foundation and growth"
+      },
+      "facility_capacity": {
+        "url": "https://images.unsplash.com/photo-1774128956215-0f3f4fd33f5d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjByZXNlYXJjaCUyMGZhY2lsaXR5JTIwbmF0dXJlfGVufDB8fHx8MTc3NzY0MTcyOHww&ixlib=rb-4.1.0&q=85",
+        "description": "Modern research facility integrated with nature"
+      },
+      "team_diverse_1": {
+        "url": "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Group of professional team members"
+      },
+      "team_diverse_2": {
+        "url": "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Team member portrait"
+      },
+      "activities_field_1": {
+        "url": "https://images.unsplash.com/photo-1726430957918-c408f6bcc9de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHw0fHxyZXNlYXJjaGVycyUyMHdvcmtpbmclMjBmaWVsZHxlbnwwfHx8fDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Researchers walking through lush field"
+      },
+      "activities_field_2": {
+        "url": "https://images.unsplash.com/photo-1630161647092-67d80215f272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxyZXNlYXJjaGVycyUyMHdvcmtpbmclMjBmaWVsZHxlbnwwfHx8fDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Group of researchers standing in grass field"
+      },
+      "partner_logo_1": {
+        "url": "https://images.unsplash.com/photo-1660792734675-63a875d406b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwxfHxjb21wYW55JTIwbG9nbyUyMHN5bWJvbHxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Partner/Sponsor abstract typography logo"
+      },
+      "partner_logo_2": {
+        "url": "https://images.unsplash.com/photo-1655437448243-08a76744b048?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxjb21wYW55JTIwbG9nbyUyMHN5bWJvbHxlbnwwfHx8YmxhY2tfYW5kX3doaXRlfDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Partner/Sponsor UI graphical logo"
+      }
+    }
+  }
+}
