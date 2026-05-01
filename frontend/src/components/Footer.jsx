@@ -1,4 +1,4 @@
-import { Leaf, Mail, Phone, MapPin } from "lucide-react";
+import { Leaf, Mail, Phone, MapPin, Facebook, Linkedin, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ORG, NAV_LINKS } from "../data/site";
 
@@ -14,15 +14,33 @@ export default function Footer() {
             <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-foreground text-primary">
               <Leaf className="w-4 h-4" strokeWidth={1.5} />
             </span>
-            <span className="font-display text-2xl">{ORG.name}</span>
+            <div className="leading-tight">
+              <div className="font-display text-2xl">{ORG.short}</div>
+              <div className="text-[10px] uppercase tracking-[0.18em] text-primary-foreground/70">
+                {ORG.tagline}
+              </div>
+            </div>
           </div>
           <p className="font-display text-3xl md:text-4xl leading-tight max-w-md">
-            {ORG.tagline}
+            {ORG.headline}
           </p>
           <p className="mt-6 text-primary-foreground/70 text-sm max-w-md leading-relaxed">
-            An independent research and implementation institute working with
-            communities at the front line of climate change since {ORG.founded}.
+            {ORG.name} is a youth-led non-profit promoting environmental
+            sustainability and reducing the vulnerability of local communities
+            to natural hazards and socio-economic risks.
           </p>
+
+          <div className="mt-8 flex items-center gap-2">
+            <a href={ORG.socials.facebook} target="_blank" rel="noreferrer" data-testid="footer-social-facebook" aria-label="Facebook" className="w-10 h-10 inline-flex items-center justify-center rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
+              <Facebook className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+            <a href={ORG.socials.linkedin} target="_blank" rel="noreferrer" data-testid="footer-social-linkedin" aria-label="LinkedIn" className="w-10 h-10 inline-flex items-center justify-center rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
+              <Linkedin className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+            <a href={ORG.socials.youtube} target="_blank" rel="noreferrer" data-testid="footer-social-youtube" aria-label="YouTube" className="w-10 h-10 inline-flex items-center justify-center rounded-full bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
+              <Youtube className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+          </div>
         </div>
 
         <div className="md:col-span-3">

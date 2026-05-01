@@ -13,7 +13,7 @@ export default function About() {
           <div className="col-span-12 lg:col-span-5">
             <div className="overline mb-5">01 — About the organization</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              An institute that <em className="not-italic text-[hsl(11_41%_42%)]">listens</em> first.
+              Building a greener future <em className="not-italic text-[hsl(11_41%_42%)]">together</em>.
             </h2>
             <div className="mt-8 rounded-3xl overflow-hidden border border-black/5">
               <img

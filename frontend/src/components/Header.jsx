@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, Leaf } from "lucide-react";
+import { Menu, X, Leaf, Facebook, Linkedin, Youtube } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { NAV_LINKS, ORG } from "../data/site";
 
@@ -47,19 +47,24 @@ export default function Header() {
           : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 lg:px-10 h-16 md:h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-6 lg:px-10 h-16 md:h-20 flex items-center justify-between gap-6">
         <Link
           to="/"
           data-testid="brand-logo-link"
-          className="flex items-center gap-2 group"
+          className="flex items-center gap-2.5 group shrink-0"
           onClick={() => window.__lenis?.scrollTo(0, { duration: 0.8 })}
         >
-          <span className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-primary text-primary-foreground">
+          <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary text-primary-foreground">
             <Leaf className="w-4 h-4" strokeWidth={1.5} />
           </span>
-          <span className="font-display text-xl tracking-tight text-foreground">
-            {ORG.name}
-          </span>
+          <div className="leading-none">
+            <div className="font-display text-xl tracking-tight text-foreground">
+              {ORG.short}
+            </div>
+            <div className="text-[10px] uppercase tracking-[0.18em] text-foreground/55 mt-0.5 hidden sm:block">
+              {ORG.tagline}
+            </div>
+          </div>
         </Link>
 
         <nav className="hidden lg:flex items-center gap-1" data-testid="primary-nav">
@@ -68,7 +73,7 @@ export default function Header() {
               key={l.id}
               data-testid={`nav-link-${l.id}`}
               onClick={() => handleNav(l.id)}
-              className="px-3 py-2 text-sm text-foreground/80 hover:text-foreground transition-colors relative group"
+              className="px-3 py-2 text-sm whitespace-nowrap text-foreground/80 hover:text-foreground transition-colors relative group"
             >
               {l.label}
               <span className="absolute left-3 right-3 -bottom-0.5 h-px bg-primary scale-x-0 group-hover:scale-x-100 origin-left transition-transform" />
@@ -77,12 +82,46 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <div className="hidden xl:flex items-center gap-1 mr-2">
+            <a
+              href={ORG.socials.facebook}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="header-social-facebook"
+              aria-label="Facebook"
+              className="w-9 h-9 inline-flex items-center justify-center rounded-full text-foreground/65 hover:text-foreground hover:bg-foreground/5 transition-colors"
+            >
+              <Facebook className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+            <a
+              href={ORG.socials.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="header-social-linkedin"
+              aria-label="LinkedIn"
+              className="w-9 h-9 inline-flex items-center justify-center rounded-full text-foreground/65 hover:text-foreground hover:bg-foreground/5 transition-colors"
+            >
+              <Linkedin className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+            <a
+              href={ORG.socials.youtube}
+              target="_blank"
+              rel="noreferrer"
+              data-testid="header-social-youtube"
+              aria-label="YouTube"
+              className="w-9 h-9 inline-flex items-center justify-center rounded-full text-foreground/65 hover:text-foreground hover:bg-foreground/5 transition-colors"
+            >
+              <Youtube className="w-4 h-4" strokeWidth={1.5} />
+            </a>
+          </div>
           <Button
-            data-testid="header-contact-cta"
-            onClick={() => handleNav("contact")}
-            className="hidden md:inline-flex rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-5"
+            data-testid="header-donate-cta"
+            asChild
+            className="hidden md:inline-flex rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground px-5"
           >
-            Get in touch
+            <a href={ORG.donateUrl} onClick={(e) => { e.preventDefault(); handleNav("contact"); }}>
+              Donate →
+            </a>
           </Button>
           <button
             data-testid="mobile-menu-toggle"
@@ -112,12 +151,23 @@ export default function Header() {
               </button>
             ))}
             <Button
-              data-testid="mobile-contact-cta"
+              data-testid="mobile-donate-cta"
               onClick={() => handleNav("contact")}
-              className="col-span-2 mt-3 rounded-full bg-primary hover:bg-primary/90 text-primary-foreground"
+              className="col-span-2 mt-3 rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground"
             >
-              Get in touch
+              Donate →
             </Button>
+            <div className="col-span-2 mt-3 flex items-center justify-center gap-2 pt-3 border-t border-black/5">
+              <a href={ORG.socials.facebook} target="_blank" rel="noreferrer" className="w-9 h-9 inline-flex items-center justify-center rounded-full hover:bg-foreground/5">
+                <Facebook className="w-4 h-4" strokeWidth={1.5} />
+              </a>
+              <a href={ORG.socials.linkedin} target="_blank" rel="noreferrer" className="w-9 h-9 inline-flex items-center justify-center rounded-full hover:bg-foreground/5">
+                <Linkedin className="w-4 h-4" strokeWidth={1.5} />
+              </a>
+              <a href={ORG.socials.youtube} target="_blank" rel="noreferrer" className="w-9 h-9 inline-flex items-center justify-center rounded-full hover:bg-foreground/5">
+                <Youtube className="w-4 h-4" strokeWidth={1.5} />
+              </a>
+            </div>
           </div>
         </div>
       )}

@@ -12,22 +12,22 @@ export default function Impact() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-12 gap-6 lg:gap-10 mb-14">
           <div className="col-span-12 lg:col-span-6">
-            <div className="overline mb-5">03 — Expected impact</div>
+            <div className="overline mb-5">03 — Our impact</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              What we expect <em className="not-italic text-[hsl(11_41%_42%)]">to leave behind</em>.
+              Wondering why we <em className="not-italic text-[hsl(11_41%_42%)]">do what we do</em>?
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-6 lg:pl-10 self-end">
             <p className="text-foreground/70 text-base md:text-lg leading-relaxed">
-              Impact is the difference between intervention and abandonment.
-              We measure ours over decades, not press cycles — and we report
-              it back to the communities first.
+              Here are some long-lasting impacts and ripple effects of our
+              programs — measured carefully, reported openly, and shared back
+              to the communities first.
             </p>
           </div>
         </div>
 
         {/* Metrics row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border rounded-3xl overflow-hidden border border-border">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-border rounded-3xl overflow-hidden border border-border">
           {IMPACT_METRICS.map((m, i) => (
             <motion.div
               key={m.label}
@@ -38,7 +38,7 @@ export default function Impact() {
               transition={{ duration: 0.45, delay: i * 0.06 }}
               className="bg-card p-7 md:p-8"
             >
-              <div className="font-display text-4xl md:text-5xl lg:text-6xl text-[hsl(106_23%_28%)] tracking-tight">
+              <div className="font-display text-4xl md:text-5xl text-[hsl(106_23%_28%)] tracking-tight">
                 {m.value}
               </div>
               <div className="mt-3 text-xs uppercase tracking-[0.18em] text-foreground/60">

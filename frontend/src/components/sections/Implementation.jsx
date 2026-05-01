@@ -67,11 +67,11 @@ export default function Implementation() {
             </div>
             <p className="font-display text-2xl md:text-3xl leading-snug">
               "We will not begin a program in a community until we have spent
-              three months simply showing up. The relationship is the
+              real time simply showing up. The relationship is the
               intervention."
             </p>
             <div className="mt-4 text-sm text-[hsl(40_29%_94%)]/65">
-              — Mateo Rivas, Director of Programs
+              — Desmond Alugnoa, Director of Programs
             </div>
           </div>
         </div>

@@ -26,7 +26,7 @@ export default function Hero() {
             className="overline mb-6"
           >
             <span className="inline-block w-8 h-px bg-foreground/40 align-middle mr-3" />
-            Independent research · Est. {ORG.founded}
+            {ORG.tagline} · Est. {ORG.founded}
           </motion.div>
 
           <motion.h1
@@ -35,11 +35,11 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.05 }}
             className="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] leading-[0.98] tracking-tight font-medium text-foreground"
           >
-            Research,{" "}
-            <span className="italic text-[hsl(11_41%_42%)]">regenerate</span>,
+            Leading the way<br />
+            to a{" "}
+            <span className="italic text-[hsl(11_41%_42%)]">greener</span>
             <br />
-            and re-imagine our<br />
-            shared ecosystems.
+            future.
           </motion.h1>
 
           <motion.p
@@ -48,9 +48,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="mt-8 max-w-xl text-base md:text-lg text-foreground/70 leading-relaxed"
           >
-            {ORG.name} works alongside communities at the front line of climate
-            change — pairing field-grounded science with locally-led action
-            across eleven countries.
+            {ORG.name} ({ORG.short}) is a youth-led non-profit promoting
+            environmental sustainability and reducing the vulnerability of
+            local communities to natural hazards and socio-economic risks.
           </motion.p>
 
           <motion.div
@@ -66,6 +66,13 @@ export default function Hero() {
             >
               Explore our work
               <ArrowRight className="ml-2 w-4 h-4" />
+            </Button>
+            <Button
+              data-testid="hero-donate-cta"
+              onClick={() => scrollToId("contact")}
+              className="rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground px-6 py-6 text-base"
+            >
+              Donate →
             </Button>
             <Button
               data-testid="hero-contact-cta"
@@ -94,10 +101,10 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 text-primary-foreground">
               <div className="overline text-primary-foreground/80 mb-2">
-                Field site · Naivasha basin
+                Field site · Greater Accra
               </div>
               <div className="font-display text-2xl leading-tight">
-                Catchment restoration entering its fourth season.
+                Community-led tree restoration entering its sixth season.
               </div>
             </div>
           </div>

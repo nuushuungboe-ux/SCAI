@@ -13,9 +13,9 @@ export default function Activities() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-12 gap-6 lg:gap-10 items-end mb-14 md:mb-20">
           <div className="col-span-12 lg:col-span-7">
-            <div className="overline mb-5">02 — Activities</div>
+            <div className="overline mb-5">02 — What we do</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Six programs, one shared <em className="not-italic text-[hsl(11_41%_42%)]">throughline</em>.
+              Preserving the earth <em className="not-italic text-[hsl(11_41%_42%)]">for future generations</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-5">

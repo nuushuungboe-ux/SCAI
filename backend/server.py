@@ -19,7 +19,7 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-app = FastAPI(title="Verdara Institute API")
+app = FastAPI(title="GAYO API")
 api_router = APIRouter(prefix="/api")
 
 # Logging
@@ -66,7 +66,7 @@ class ContactSubmission(BaseModel):
 # ----- Routes -----
 @api_router.get("/")
 async def root():
-    return {"message": "Verdara Institute API", "status": "ok"}
+    return {"message": "GAYO API", "status": "ok"}
 
 
 @api_router.post("/status", response_model=StatusCheck)
@@ -113,12 +113,14 @@ async def list_contacts(limit: int = 100):
 @api_router.get("/org/info")
 async def org_info():
     return {
-        "name": "Verdara Institute",
-        "tagline": "Research, regenerate, and re-imagine our shared ecosystems.",
+        "name": "Green Africa Youth Organization",
+        "short": "GAYO",
+        "tagline": "Service to Nature!",
+        "headline": "Leading the way to a greener future",
         "founded": 2014,
-        "headquarters": "Geneva, Switzerland",
-        "email": "hello@verdara.org",
-        "phone": "+41 22 555 0140",
+        "headquarters": "Accra, Ghana",
+        "email": "info@gayoghana.org",
+        "phone": "+233 30 290 1010",
     }
 
 
