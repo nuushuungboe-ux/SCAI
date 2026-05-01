@@ -13,7 +13,7 @@ export default function About() {
           <div className="col-span-12 lg:col-span-5">
             <div className="overline mb-5">01 — About the organization</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Building a greener future <em className="not-italic text-[hsl(11_41%_42%)]">together</em>.
+              An evidence-based, climate-resilient <em className="not-italic text-[hsl(195_60%_38%)]">Africa</em>.
             </h2>
             <div className="mt-8 rounded-3xl overflow-hidden border border-black/5">
               <img
@@ -45,7 +45,7 @@ export default function About() {
                   className="bg-card p-7"
                   data-testid={`about-pillar-${i}`}
                 >
-                  <div className="font-display text-3xl text-[hsl(106_23%_33%)]">
+                  <div className="font-display text-3xl text-[hsl(170_50%_28%)]">
                     0{i + 1}
                   </div>
                   <h3 className="mt-3 font-display text-2xl tracking-tight">

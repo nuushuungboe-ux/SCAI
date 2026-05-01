@@ -13,21 +13,21 @@ export default function Activities() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-12 gap-6 lg:gap-10 items-end mb-14 md:mb-20">
           <div className="col-span-12 lg:col-span-7">
-            <div className="overline mb-5">02 — What we do</div>
+            <div className="overline mb-5">02 — Activities</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Preserving the earth <em className="not-italic text-[hsl(11_41%_42%)]">for future generations</em>.
+              Six programs, one shared <em className="not-italic text-[hsl(195_60%_38%)]">throughline</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-5">
             <p className="text-foreground/70 text-base md:text-lg leading-relaxed">
-              Our work spans soil to policy, but every program is grounded in
-              the same simple test: does it leave the community more capable
-              than it found them?
+              SCAI's activities advance the SDGs through evidence-based policy,
+              inclusive engagement, and technology-enabled learning — six
+              programs, all grounded in measurable impact.
             </p>
             <Link
               to="/activities"
               data-testid="activities-detail-link"
-              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(11_41%_42%)] transition-colors"
+              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(195_60%_38%)] transition-colors"
             >
               <span className="text-sm font-medium underline underline-offset-4">
                 Read the full programs page
@@ -81,10 +81,10 @@ export default function Activities() {
                   </div>
                 )}
                 <div className="flex items-start justify-between gap-4">
-                  <div className="font-display text-3xl text-[hsl(106_23%_33%)]">
+                  <div className="font-display text-3xl text-[hsl(170_50%_28%)]">
                     {a.code}
                   </div>
-                  <ArrowUpRight className="w-5 h-5 text-foreground/40 group-hover:text-[hsl(11_41%_42%)] group-hover:rotate-12 transition-all" />
+                  <ArrowUpRight className="w-5 h-5 text-foreground/40 group-hover:text-[hsl(195_60%_38%)] group-hover:rotate-12 transition-all" />
                 </div>
                 <h3 className="mt-4 font-display text-2xl md:text-3xl tracking-tight leading-tight">
                   {a.title}

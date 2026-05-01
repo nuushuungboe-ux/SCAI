@@ -1,8 +1,8 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Wrench, Users } from "lucide-react";
+import { GraduationCap, Wrench, Users, Network, Share2 } from "lucide-react";
 import { CAPACITY_TRACKS, IMAGES } from "../../data/site";
 
-const ICONS = [GraduationCap, Wrench, Users];
+const ICONS = [GraduationCap, Wrench, Users, Network, Share2];
 
 export default function CapacityBuilding() {
   return (
@@ -18,14 +18,15 @@ export default function CapacityBuilding() {
               05 — Capacity building & technology transfer
             </div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Knowledge that <em className="not-italic text-[hsl(11_41%_42%)]">stays</em>.
+              Capacity that <em className="not-italic text-[hsl(195_60%_38%)]">stays</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-5">
             <p className="text-foreground/70 text-base md:text-lg leading-relaxed">
-              We measure technology transfer by what continues to function
-              after we leave — and what gets adapted, repaired, and improved
-              by the people who depend on it.
+              SCAI catalyzes positive change by promoting innovative solutions,
+              fostering collaboration, and empowering communities — through
+              institutional strengthening, technical training, and open
+              technology transfer.
             </p>
           </div>
         </div>
@@ -54,7 +55,7 @@ export default function CapacityBuilding() {
                   className="bg-card border border-black/5 rounded-2xl p-7 md:p-8 flex flex-col md:flex-row gap-6 hover:-translate-y-0.5 transition-transform"
                 >
                   <div className="md:w-14 md:shrink-0">
-                    <div className="w-12 h-12 rounded-xl bg-[hsl(106_23%_33%)] text-primary-foreground inline-flex items-center justify-center">
+                    <div className="w-12 h-12 rounded-xl bg-[hsl(170_50%_28%)] text-primary-foreground inline-flex items-center justify-center">
                       <Icon className="w-5 h-5" strokeWidth={1.5} />
                     </div>
                   </div>

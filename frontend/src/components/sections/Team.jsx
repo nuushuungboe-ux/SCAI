@@ -15,7 +15,7 @@ export default function Team() {
           <div className="col-span-12 lg:col-span-7">
             <div className="overline mb-5">08 — Team & staff</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              The people <em className="not-italic text-[hsl(11_41%_42%)]">behind</em> the work.
+              The people <em className="not-italic text-[hsl(195_60%_38%)]">behind</em> the work.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-5">
@@ -26,7 +26,7 @@ export default function Team() {
             <Link
               to="/team"
               data-testid="team-detail-link"
-              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(11_41%_42%)] transition-colors"
+              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(195_60%_38%)] transition-colors"
             >
               <span className="text-sm font-medium underline underline-offset-4">
                 See the full team
@@ -56,7 +56,7 @@ export default function Team() {
                 />
               </div>
               <div className="p-6">
-                <div className="overline text-[hsl(11_41%_42%)] mb-2">
+                <div className="overline text-[hsl(195_60%_38%)] mb-2">
                   {m.role}
                 </div>
                 <h3 className="font-display text-2xl tracking-tight">

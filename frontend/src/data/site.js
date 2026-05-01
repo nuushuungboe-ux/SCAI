@@ -1,25 +1,26 @@
 // Centralized site copy — edit here to update all sections.
 export const ORG = {
-  name: "Green Africa Youth Organization",
-  short: "GAYO",
-  tagline: "Service to Nature!",
-  headline: "Leading the way to a greener future",
-  founded: 2014,
-  hq: "Accra, Ghana",
-  email: "info@gayoghana.org",
+  name: "Smart Climate Action International",
+  short: "SCAI",
+  tagline: "Evidence-driven policy · Inclusive action · Climate resilient Africa",
+  headline: "Practical climate action across Africa.",
+  founded: 2021,
+  hq: "Africa",
+  email: "info@scai.africa",
   phone: "+233 30 290 1010",
-  address: "Achimota, Accra, Ghana",
+  address: "Pan-African operations · HQ in Africa",
   donateUrl: "#donate",
+  logo: "/assets/scai-logo.png",
   socials: {
-    facebook: "https://www.facebook.com/GreenAfricaYouthOrganization",
-    linkedin: "https://www.linkedin.com/company/green-africa-youth-organization",
-    youtube: "https://www.youtube.com/@GreenAfricaYouthOrganization",
+    facebook: "https://www.facebook.com/",
+    linkedin: "https://www.linkedin.com/",
+    youtube: "https://www.youtube.com/",
   },
 };
 
 export const NAV_LINKS = [
   { id: "about", label: "About" },
-  { id: "activities", label: "Our Work" },
+  { id: "activities", label: "Activities" },
   { id: "impact", label: "Impact" },
   { id: "implementation", label: "Implementation" },
   { id: "capacity", label: "Capacity" },
@@ -30,238 +31,288 @@ export const NAV_LINKS = [
 ];
 
 export const ABOUT = {
-  heading: "Building a greener future together",
+  heading: "An evidence-based, climate-resilient Africa.",
   mission:
-    "Green Africa Youth Organization (GAYO) is a youth-led non-profit promoting environmental sustainability and reducing the vulnerability of local communities to natural hazards and socio-economic risks across Africa.",
+    "Smart Climate Action International (SCAI) is a non-profit organization dedicated to practical climate sustainability across Africa. We help governments and stakeholders design, adopt, and operate sustainability policies and frameworks for waste, water, construction, manufacturing, mining, energy, and climate-smart agriculture.",
   vision:
-    "An Africa where every young person, woman, and community has the knowledge, skills, and agency to live in harmony with a thriving natural environment.",
+    "An evidence-based, climate-resilient Africa where sustainable choices are the norm and policy translates into measurable impact.",
   pillars: [
     {
-      title: "Youth empowerment",
+      title: "Evidence first",
       body:
-        "Skills development, training, and public education that turn young Africans into stewards of their own environment and economy.",
+        "Policy, programs, and pilots grounded in data — with MRV systems, baselines, and independent evaluation built in from day one.",
     },
     {
-      title: "Inclusive by design",
+      title: "Inclusive & equitable",
       body:
-        "Programs centre children, youth, and women with less adaptive capacity — the people most exposed to climate and economic shocks.",
+        "Public institutions, industry, communities, women, and youth all have a role. Our programs are co-designed with the people they serve.",
     },
     {
-      title: "Action with science",
+      title: "Local ownership",
       body:
-        "We pair community-led action with measurable evidence so that every tonne, tree, and trainee is accounted for and improved upon.",
+        "We build national pools of trainers, hand pilots to local cooperatives, and prefer open licensing so capability stays in-country.",
     },
   ],
 };
 
-// ACTIVITIES = "Our Work" — GAYO's three pillars + supporting programs
+// ACTIVITIES — straight from the SCAI profile
 export const ACTIVITIES = [
   {
     code: "01",
-    title: "Climate Change",
+    title: "Policy advisory & framework development",
     summary:
-      "Protecting vulnerable communities and promoting sustainable development amidst climate change impacts — through advocacy, climate education, and locally-led adaptation.",
-    tags: ["Adaptation", "Education", "Advocacy"],
+      "Drafting and revising national and local policies, climate strategies, action plans, and regulations; designing sector standards and building MRV systems for GHGs, air & water pollutants, and resource efficiency.",
+    tags: ["Policy", "MRV", "Standards"],
   },
   {
     code: "02",
-    title: "Circular Economy",
+    title: "Stakeholder engagement & community training",
     summary:
-      "Reducing waste, conserving resources, and promoting sustainability through efficient resource management, plastic recovery, and community-run composting.",
-    tags: ["Waste", "Composting", "Recycling"],
+      "Co-creation workshops with ministries, county authorities, the private sector, CSOs, and traditional leaders; community-based training on waste segregation, water-safety planning, climate-smart agriculture, and urban greening.",
+    tags: ["Workshops", "Training"],
   },
   {
     code: "03",
-    title: "Disaster Risk Reduction",
+    title: "Youth climate literacy & EdTech",
     summary:
-      "Enhancing community resilience and reducing the impact of natural disasters on vulnerable populations through preparedness, early warning, and recovery support.",
-    tags: ["Resilience", "Preparedness"],
+      "A virtual gaming app and online brain-teaser platform that teaches climate and sustainability concepts to teenagers, aligned with school curricula and local languages — plus hackathons and green-innovation challenges in schools.",
+    tags: ["EdTech", "Gaming", "Schools"],
   },
   {
     code: "04",
-    title: "Native Tree Restoration",
+    title: "Capacity building for institutions & industry",
     summary:
-      "Community nurseries and reforestation drives that have planted 20,000+ native trees in degraded landscapes across our project sites.",
-    tags: ["Reforestation", "Biodiversity"],
+      "Training-of-Trainers (ToT) for regulators on permitting, audits, compliance, and data systems; industrial decarbonization and cleaner-production coaching including energy audits, process optimization, and circularity.",
+    tags: ["ToT", "Industry", "Decarbonization"],
   },
   {
     code: "05",
-    title: "Green Jobs & Skills",
+    title: "Pilot & demonstration projects",
     summary:
-      "Training pathways into the green economy — from waste cooperatives to compost enterprises — that have created 700+ green jobs.",
-    tags: ["Livelihoods", "Cooperatives"],
+      "Community recycling hubs, composting schemes, rainwater harvesting and nature-based stormwater solutions; climate-smart agriculture pilots covering soil-moisture monitoring, climate-resilient cropping, and regenerative practices.",
+    tags: ["Pilots", "Circular economy", "Water"],
   },
   {
     code: "06",
-    title: "Public Education",
+    title: "Knowledge products & advocacy",
     summary:
-      "Schools outreach, community dialogues, and youth-led campaigns that build environmental literacy and behaviour change at scale.",
-    tags: ["Education", "Campaigns"],
+      "Toolkits, policy briefs, sector guidelines, and open educational resources; participation in multi-stakeholder dialogues, conferences, and public campaigns to strengthen a culture of sustainability.",
+    tags: ["Toolkits", "Advocacy", "Open"],
   },
 ];
 
-// Impact metrics — straight from GAYO content
+// Expected Impact pillars from the profile
 export const IMPACT_METRICS = [
-  { value: "3,000+", label: "Women empowered" },
-  { value: "200", label: "Tonnes of plastics processed" },
-  { value: "20,000+", label: "Native trees planted" },
-  { value: "700+", label: "Green jobs created" },
-  { value: "40+", label: "Tonnes of compost produced" },
-  { value: "5,000+", label: "Youth empowered" },
+  { value: "Research & innovation", label: "New knowledge for a climate-resilient Africa" },
+  { value: "Knowledge sharing", label: "A hub connecting governments, communities & CSOs" },
+  { value: "Capacity & education", label: "Skills and tools to mainstream sustainability" },
+  { value: "Advocacy & policy", label: "Evidence-based regulations from local to national" },
 ];
 
 export const IMPACT_OUTCOMES = [
   {
-    title: "Cleaner streets, stronger livelihoods",
+    title: "Research & innovation",
     body:
-      "Community-run waste cooperatives have processed over 200 tonnes of plastics — turning a public-health hazard into a livelihood for waste pickers and youth entrepreneurs.",
+      "SCAI's research generates new knowledge and practical innovations for a climate-resilient Africa — identifying gaps in policies and proposing evidence-based, implementation-ready solutions.",
   },
   {
-    title: "Trees that hold the soil",
+    title: "Knowledge sharing & exchange",
     body:
-      "20,000+ native trees planted across degraded sites — selected with local elders so the species are right for the ecosystem and useful to the community.",
+      "We serve as a hub connecting government ministries, policymakers, community leaders, practitioners, and CSOs — fostering cross-learning and accelerating uptake of best practices.",
   },
   {
-    title: "A green economy that includes women",
+    title: "Capacity building & education",
     body:
-      "3,000+ women trained in composting, waste enterprise, and climate-smart agriculture — most now leading their own income-generating activities.",
+      "Through Youth Climate Literacy, EdTech programs, and targeted training, SCAI equips people and organizations with the skills and tools to mainstream sustainability and advance the SDGs.",
+  },
+  {
+    title: "Advocacy & policy influence",
+    body:
+      "In collaboration with CSOs, NGOs, and community leaders, SCAI advances evidence-based policies and shapes enabling regulations from local to national levels.",
   },
 ];
 
+// Implementation phases — straight from the profile
 export const IMPLEMENTATION_PHASES = [
   {
     phase: "01",
-    name: "Listen",
+    name: "Needs assessment",
     body:
-      "We begin every project with weeks of community dialogue — household visits, youth circles, and women's group meetings — to surface real priorities, not assumed ones.",
+      "Thorough needs assessments to identify priority issues and align activities with the SDGs to maximize impact.",
   },
   {
     phase: "02",
-    name: "Co-design",
+    name: "Strategic planning",
     body:
-      "Local steering committees co-design the program with our team. Targets, indicators, and success criteria are set together before any activity begins.",
+      "A strategic plan for each project with clear objectives, milestones, and action steps — drawing on multidisciplinary expertise.",
   },
   {
     phase: "03",
-    name: "Pilot",
+    name: "Resources & partnerships",
     body:
-      "Small-scale pilots — a single waste cooperative, a single school, a single neighbourhood — run for three to nine months to validate what actually works.",
+      "Partner with governments, donors, non-profits, and academia to leverage expertise, networks, and funding — and amplify impact.",
   },
   {
     phase: "04",
-    name: "Scale & steward",
+    name: "Capacity & sharing",
     body:
-      "What works is handed to local cooperatives, women's groups, and youth leaders with the tools, training, and follow-up support to sustain it after we step back.",
+      "Empower institutions, local leaders, and individuals through workshops, training, knowledge-sharing platforms, and EdTech programs.",
+  },
+  {
+    phase: "05",
+    name: "Monitoring & adaptation",
+    body:
+      "Robust M&E systems with regular assessments against indicators, incorporating feedback to adapt and improve implementation.",
+  },
+  {
+    phase: "06",
+    name: "Advocacy & awareness",
+    body:
+      "Evidence-based research and policy briefs; multi-stakeholder dialogues; and awareness via social, traditional, and community media.",
   },
 ];
 
 export const CAPACITY_TRACKS = [
   {
-    title: "Skills & training",
+    title: "Institutional strengthening",
     body:
-      "Field-school cohorts running quarterly across our hubs — from composting and plastic processing to climate-smart agriculture and disaster preparedness.",
-    stat: "5,000+ youth trained",
+      "Public-sector training on policy execution, budgeting, procurement, compliance, and data governance.",
+    stat: "Public-sector capability",
   },
   {
-    title: "Open technology transfer",
+    title: "Technical training",
     body:
-      "All training curricula, composting protocols, and waste-cooperative playbooks are released openly — translated into local languages and adapted by community trainers.",
-    stat: "Open toolkits, freely shared",
+      "Energy and water audits, circular-economy design, Life Cycle Assessment (LCA), environmental monitoring, and nature-based solutions.",
+    stat: "Hands-on, sector-specific",
   },
   {
-    title: "Women-led enterprises",
+    title: "Train-the-Trainer (ToT)",
     body:
-      "Dedicated mentorship and seed support for women setting up green enterprises — composting, recycling, urban agriculture, and eco-tourism.",
-    stat: "3,000+ women supported",
+      "Building national and local pools of certified trainers for lasting coverage long after our programs conclude.",
+    stat: "Certified national trainers",
+  },
+  {
+    title: "Communities of practice",
+    body:
+      "Sector working groups, peer-learning exchanges, and structured mentorship across countries and disciplines.",
+    stat: "Cross-country learning",
+  },
+  {
+    title: "Technology transfer",
+    body:
+      "Demonstration sites and replication toolkits; open licensing where feasible; vendor-neutral selection with life-cycle costing; embedded O&M; and engagement of local integrators for installation, maintenance, and after-sales support.",
+    stat: "Open · vendor-neutral · local",
   },
 ];
 
 export const EVALUATION = {
   intro:
-    "Every program carries a parallel monitoring, evaluation, and learning track — independent, transparent, and shared back with communities first, not funders.",
+    "We evaluate progress and impact toward a climate-resilient Africa — assessing effectiveness, measuring outcomes, and identifying areas for improvement. Baseline–midline–endline assessments, with counterfactuals where appropriate.",
   framework: [
     {
-      title: "Baseline & endline",
+      title: "Policy & governance",
       body:
-        "Mixed-methods baselines repeated at 12 and 24 months, designed with the communities that will read the results.",
+        "Number of policies/standards adopted and percentage of budgeted actions implemented.",
     },
     {
-      title: "Independent review",
+      title: "Climate & environment",
       body:
-        "Annual third-party reviews of our flagship programs; reports are published openly on our resource page.",
+        "tCO₂e reduced, % reduction in PM2.5/NOx, % improvement in effluent compliance, % of waste diverted.",
     },
     {
-      title: "Adaptive learning",
+      title: "Water security",
       body:
-        "Quarterly learning sessions where field teams, partners, and community delegates re-shape the program based on evidence.",
+        "Non-revenue water reduction; people gaining access to safely managed water and sanitation.",
     },
     {
-      title: "Open data",
+      title: "Agriculture",
       body:
-        "Anonymised datasets and protocols are shared back to research partners and the wider African environmental community.",
+        "Yield stability under climate stress, soil organic carbon trends, and water-use efficiency.",
+    },
+    {
+      title: "Inclusion",
+      body:
+        "% of women and youth trained or employed in green roles, plus satisfaction scores from vulnerable groups.",
+    },
+    {
+      title: "Education",
+      body:
+        "Active users of the climate gaming app and learning gains (pre/post-tests).",
+    },
+    {
+      title: "Data systems",
+      body:
+        "Mobile data collection, QA/QC protocols, and open dashboards for transparency.",
+    },
+    {
+      title: "Accountability",
+      body:
+        "Independent audits and external evaluations for multi-year programs.",
     },
   ],
 };
 
+// Partner categories — directly from the profile
 export const PARTNERS = [
-  { name: "United Nations Environment Programme", type: "UN partner" },
-  { name: "GIZ", type: "Funding partner" },
-  { name: "Heinrich Böll Stiftung", type: "Funding partner" },
-  { name: "Ghana EPA", type: "Government partner" },
-  { name: "African Development Bank", type: "Funding partner" },
-  { name: "University of Ghana", type: "Research partner" },
-  { name: "Ellen MacArthur Foundation", type: "Knowledge partner" },
-  { name: "Local Conservation Foundation", type: "Implementation partner" },
+  { name: "Ministries of Environment, Energy, Water, Agriculture, Industry, Mining & Education", type: "Government partners" },
+  { name: "Municipalities and Utilities", type: "Government partners" },
+  { name: "Community-based & civil-society organizations", type: "Communities & CSOs" },
+  { name: "Regional & international NGOs / INGOs", type: "Regional/International" },
+  { name: "Bilateral and multilateral donors", type: "Donors" },
+  { name: "Universities and research institutes", type: "Academia & research" },
+  { name: "Manufacturers, agri-businesses, mining firms, startups & financiers", type: "Private sector" },
+  { name: "Software developers, data-platform providers & content creators", type: "Tech & EdTech partners" },
 ];
 
+// Team placeholders — replace with real SCAI staff when provided
 export const TEAM = [
   {
-    name: "Joshua Amponsem",
-    role: "Founder & Executive Director",
+    name: "Executive Director",
+    role: "Office of the Executive Director",
     bio:
-      "Climate adaptation specialist and youth advocate. Founded GAYO to put young Africans at the centre of the continent's response to climate change.",
+      "Leads SCAI's strategic direction across policy, programs, and partnerships — championing evidence-based climate action across the African continent.",
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
   },
   {
-    name: "Desmond Alugnoa",
-    role: "Director, Programs",
+    name: "Director, Policy & MRV",
+    role: "Policy advisory & framework development",
     bio:
-      "Leads field implementation across Ghana and the wider region. Background in waste management and circular-economy enterprise development.",
-    image:
-      "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
-  },
-  {
-    name: "Abena Owusu",
-    role: "Head of Climate Change",
-    bio:
-      "Leads our climate adaptation, education, and advocacy work — translating field evidence into policy briefs and community programming.",
+      "Heads SCAI's policy advisory work, including national and local climate strategies, sector standards, and measurement, reporting, and verification systems.",
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
   },
   {
-    name: "Kwesi Mensah",
-    role: "Head of Circular Economy",
+    name: "Director, Programs",
+    role: "Stakeholder engagement & community training",
     bio:
-      "Builds and supports the waste cooperatives and composting enterprises that power our circular-economy programming.",
+      "Leads field implementation across SCAI's programs — co-design workshops with ministries, counties, private sector, CSOs, and traditional leaders.",
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
   },
   {
-    name: "Ama Boateng",
-    role: "Head of Disaster Risk Reduction",
+    name: "Head of Youth & EdTech",
+    role: "Youth climate literacy & EdTech",
     bio:
-      "Designs preparedness and early-warning programming with vulnerable coastal and peri-urban communities across the country.",
+      "Builds SCAI's youth climate-learning gaming platform and the school-based programs around it — multilingual and curriculum-aligned.",
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
   },
   {
-    name: "Selasi Kuwornu",
-    role: "Director, Partnerships",
+    name: "Head of Capacity & Industry",
+    role: "Capacity building for institutions & industry",
     bio:
-      "Stewards GAYO's funding, government, and academic partnerships — keeping our work coordinated with the wider African ecosystem.",
+      "Designs and delivers Training-of-Trainers (ToT) programs and industrial decarbonization coaching with regulators and industry partners.",
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+  },
+  {
+    name: "Head of Monitoring & Evaluation",
+    role: "Evaluation & accountability",
+    bio:
+      "Owns SCAI's evaluation framework: baseline-midline-endline design, KPIs across policy, climate, water, agriculture, inclusion, and education.",
+    image:
+      "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
   },
 ];
 

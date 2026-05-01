@@ -1,4 +1,4 @@
-import { Leaf, Mail, Phone, MapPin, Facebook, Linkedin, Youtube } from "lucide-react";
+import { Mail, Phone, MapPin, Facebook, Linkedin, Youtube } from "lucide-react";
 import { Link } from "react-router-dom";
 import { ORG, NAV_LINKS } from "../data/site";
 
@@ -10,14 +10,16 @@ export default function Footer() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10 py-20 md:py-24 grid grid-cols-1 md:grid-cols-12 gap-12 relative z-10">
         <div className="md:col-span-5">
-          <div className="flex items-center gap-2 mb-6">
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-foreground text-primary">
-              <Leaf className="w-4 h-4" strokeWidth={1.5} />
-            </span>
+          <div className="flex items-center gap-3 mb-6">
+            <img
+              src={ORG.logo}
+              alt={`${ORG.short} logo`}
+              className="h-12 w-auto rounded-md bg-primary-foreground/10 p-1"
+            />
             <div className="leading-tight">
               <div className="font-display text-2xl">{ORG.short}</div>
-              <div className="text-[10px] uppercase tracking-[0.18em] text-primary-foreground/70">
-                {ORG.tagline}
+              <div className="text-[10px] uppercase tracking-[0.16em] text-primary-foreground/70 max-w-[14rem]">
+                {ORG.name}
               </div>
             </div>
           </div>

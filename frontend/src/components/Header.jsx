@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, Leaf, Facebook, Linkedin, Youtube } from "lucide-react";
+import { Menu, X, Facebook, Linkedin, Youtube } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { NAV_LINKS, ORG } from "../data/site";
 
@@ -51,18 +51,20 @@ export default function Header() {
         <Link
           to="/"
           data-testid="brand-logo-link"
-          className="flex items-center gap-2.5 group shrink-0"
+          className="flex items-center gap-3 group shrink-0"
           onClick={() => window.__lenis?.scrollTo(0, { duration: 0.8 })}
         >
-          <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary text-primary-foreground">
-            <Leaf className="w-4 h-4" strokeWidth={1.5} />
-          </span>
-          <div className="leading-none">
-            <div className="font-display text-xl tracking-tight text-foreground">
-              {ORG.short}
+          <img
+            src={ORG.logo}
+            alt={`${ORG.short} logo`}
+            className="h-11 md:h-12 w-auto rounded-md"
+          />
+          <div className="leading-tight hidden sm:block">
+            <div className="font-display text-base md:text-lg tracking-tight text-foreground max-w-[14rem] leading-[1.05]">
+              {ORG.name}
             </div>
-            <div className="text-[10px] uppercase tracking-[0.18em] text-foreground/55 mt-0.5 hidden sm:block">
-              {ORG.tagline}
+            <div className="text-[10px] uppercase tracking-[0.16em] text-foreground/55 mt-1">
+              {ORG.short}
             </div>
           </div>
         </Link>
@@ -117,7 +119,7 @@ export default function Header() {
           <Button
             data-testid="header-donate-cta"
             asChild
-            className="hidden md:inline-flex rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground px-5"
+            className="hidden md:inline-flex rounded-full bg-[hsl(45_85%_48%)] hover:bg-[hsl(45_85%_42%)] text-primary-foreground px-5"
           >
             <a href={ORG.donateUrl} onClick={(e) => { e.preventDefault(); handleNav("contact"); }}>
               Donate →
@@ -153,7 +155,7 @@ export default function Header() {
             <Button
               data-testid="mobile-donate-cta"
               onClick={() => handleNav("contact")}
-              className="col-span-2 mt-3 rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground"
+              className="col-span-2 mt-3 rounded-full bg-[hsl(45_85%_48%)] hover:bg-[hsl(45_85%_42%)] text-primary-foreground"
             >
               Donate →
             </Button>

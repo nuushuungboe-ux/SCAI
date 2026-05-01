@@ -19,7 +19,7 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
-app = FastAPI(title="GAYO API")
+app = FastAPI(title="SCAI API")
 api_router = APIRouter(prefix="/api")
 
 # Logging
@@ -66,7 +66,7 @@ class ContactSubmission(BaseModel):
 # ----- Routes -----
 @api_router.get("/")
 async def root():
-    return {"message": "GAYO API", "status": "ok"}
+    return {"message": "SCAI API", "status": "ok"}
 
 
 @api_router.post("/status", response_model=StatusCheck)
@@ -113,13 +113,13 @@ async def list_contacts(limit: int = 100):
 @api_router.get("/org/info")
 async def org_info():
     return {
-        "name": "Green Africa Youth Organization",
-        "short": "GAYO",
-        "tagline": "Service to Nature!",
-        "headline": "Leading the way to a greener future",
-        "founded": 2014,
-        "headquarters": "Accra, Ghana",
-        "email": "info@gayoghana.org",
+        "name": "Smart Climate Action International",
+        "short": "SCAI",
+        "tagline": "Evidence-driven policy · Inclusive action · Climate resilient Africa",
+        "headline": "Practical climate action across Africa.",
+        "founded": 2021,
+        "headquarters": "Africa",
+        "email": "info@scai.africa",
         "phone": "+233 30 290 1010",
     }
 

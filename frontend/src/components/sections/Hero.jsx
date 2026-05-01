@@ -26,7 +26,7 @@ export default function Hero() {
             className="overline mb-6"
           >
             <span className="inline-block w-8 h-px bg-foreground/40 align-middle mr-3" />
-            {ORG.tagline} · Est. {ORG.founded}
+            Evidence-driven · Inclusive · Climate-resilient Africa
           </motion.div>
 
           <motion.h1
@@ -35,11 +35,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.05 }}
             className="font-display text-5xl sm:text-6xl lg:text-7xl xl:text-[5.5rem] leading-[0.98] tracking-tight font-medium text-foreground"
           >
-            Leading the way<br />
-            to a{" "}
-            <span className="italic text-[hsl(11_41%_42%)]">greener</span>
-            <br />
-            future.
+            Practical climate<br />
+            action across{" "}
+            <span className="italic text-[hsl(195_60%_38%)]">Africa</span>.
           </motion.h1>
 
           <motion.p
@@ -48,9 +46,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.15 }}
             className="mt-8 max-w-xl text-base md:text-lg text-foreground/70 leading-relaxed"
           >
-            {ORG.name} ({ORG.short}) is a youth-led non-profit promoting
-            environmental sustainability and reducing the vulnerability of
-            local communities to natural hazards and socio-economic risks.
+            {ORG.name} ({ORG.short}) helps governments and stakeholders design,
+            adopt, and operate sustainability policies and frameworks across
+            waste, water, energy, industry, and climate-smart agriculture.
           </motion.p>
 
           <motion.div
@@ -70,7 +68,7 @@ export default function Hero() {
             <Button
               data-testid="hero-donate-cta"
               onClick={() => scrollToId("contact")}
-              className="rounded-full bg-[hsl(11_41%_48%)] hover:bg-[hsl(11_41%_42%)] text-primary-foreground px-6 py-6 text-base"
+              className="rounded-full bg-[hsl(45_85%_48%)] hover:bg-[hsl(195_60%_38%)] text-primary-foreground px-6 py-6 text-base"
             >
               Donate →
             </Button>
@@ -101,14 +99,14 @@ export default function Hero() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 text-primary-foreground">
               <div className="overline text-primary-foreground/80 mb-2">
-                Field site · Greater Accra
+                Programs · Pan-African
               </div>
               <div className="font-display text-2xl leading-tight">
-                Community-led tree restoration entering its sixth season.
+                Pilot circular-economy and climate-smart agriculture sites in motion.
               </div>
             </div>
           </div>
-          <div className="hidden lg:block absolute -left-10 -bottom-10 w-44 h-44 rounded-full bg-[hsl(11_41%_58%/0.18)] blur-2xl -z-10" />
+          <div className="hidden lg:block absolute -left-10 -bottom-10 w-44 h-44 rounded-full bg-[hsl(195_60%_50%/0.18)] blur-2xl -z-10" />
         </motion.div>
       </div>
 

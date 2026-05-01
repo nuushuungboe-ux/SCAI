@@ -71,27 +71,27 @@ html.lenis, html.lenis body {
 @layer base {
     :root {
         --background: 40 29% 96%;
-        --foreground: 0 0% 10%;
+        --foreground: 195 30% 12%;
         --card: 39 30% 98%;
-        --card-foreground: 0 0% 12%;
+        --card-foreground: 195 30% 14%;
         --popover: 40 29% 96%;
-        --popover-foreground: 0 0% 10%;
-        --primary: 106 23% 33%;
+        --popover-foreground: 195 30% 12%;
+        --primary: 170 50% 28%;
         --primary-foreground: 0 0% 100%;
-        --secondary: 11 41% 58%;
+        --secondary: 195 60% 40%;
         --secondary-foreground: 0 0% 100%;
         --muted: 39 28% 89%;
-        --muted-foreground: 0 0% 35%;
+        --muted-foreground: 195 15% 35%;
         --accent: 39 25% 91%;
-        --accent-foreground: 106 23% 33%;
+        --accent-foreground: 170 50% 28%;
         --destructive: 0 70% 45%;
         --destructive-foreground: 0 0% 100%;
         --border: 39 28% 84%;
         --input: 39 28% 84%;
-        --ring: 106 23% 33%;
-        --chart-1: 106 23% 33%;
-        --chart-2: 11 41% 58%;
-        --chart-3: 39 28% 60%;
+        --ring: 170 50% 28%;
+        --chart-1: 170 50% 30%;
+        --chart-2: 195 60% 42%;
+        --chart-3: 45 85% 55%;
         --chart-4: 200 30% 45%;
         --chart-5: 38 60% 55%;
         --radius: 0.625rem;

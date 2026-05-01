@@ -18,19 +18,19 @@ export default function Partnerships() {
           <div className="col-span-12 lg:col-span-7">
             <div className="overline mb-5">07 — Partnerships</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              We do nothing <em className="not-italic text-[hsl(11_41%_42%)]">alone</em>.
+              We deliver <em className="not-italic text-[hsl(195_60%_38%)]">together</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-5">
             <p className="text-foreground/70 text-base md:text-lg leading-relaxed">
-              Funders, ministries, universities, and cooperatives — every
-              program is held up by a network of people who carry it forward
-              long after our involvement ends.
+              SCAI partners across government, civil society, academia, the
+              private sector, and EdTech — with the right partners for the
+              right phase of each program.
             </p>
             <Link
               to="/partnerships"
               data-testid="partnerships-detail-link"
-              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(11_41%_42%)] transition-colors"
+              className="inline-flex items-center gap-2 mt-5 text-foreground hover:text-[hsl(195_60%_38%)] transition-colors"
             >
               <span className="text-sm font-medium underline underline-offset-4">
                 See all current partners
@@ -48,7 +48,7 @@ export default function Partnerships() {
                 key={`${p.name}-${i}`}
                 className="font-display text-2xl md:text-3xl text-foreground/45 hover:text-foreground transition-colors flex items-center gap-3"
               >
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-[hsl(11_41%_58%)]" />
+                <span className="inline-block w-1.5 h-1.5 rounded-full bg-[hsl(195_60%_50%)]" />
                 {p.name}
               </div>
             ))}
@@ -69,7 +69,7 @@ export default function Partnerships() {
               transition={{ duration: 0.45, delay: (i % 4) * 0.06 }}
               className="bg-card border border-black/5 rounded-2xl p-6 hover:-translate-y-1 transition-transform"
             >
-              <div className="text-xs uppercase tracking-[0.18em] text-[hsl(11_41%_42%)] font-semibold">
+              <div className="text-xs uppercase tracking-[0.18em] text-[hsl(195_60%_38%)] font-semibold">
                 {p.type}
               </div>
               <div className="mt-3 font-display text-xl tracking-tight leading-tight">

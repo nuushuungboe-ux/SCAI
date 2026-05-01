@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
-import { TrendingUp } from "lucide-react";
-import { IMPACT_METRICS, IMPACT_OUTCOMES } from "../../data/site";
+import { Microscope, Share2, GraduationCap, Megaphone } from "lucide-react";
+import { IMPACT_OUTCOMES } from "../../data/site";
+
+const ICONS = [Microscope, Share2, GraduationCap, Megaphone];
 
 export default function Impact() {
   return (
@@ -12,63 +14,46 @@ export default function Impact() {
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-12 gap-6 lg:gap-10 mb-14">
           <div className="col-span-12 lg:col-span-6">
-            <div className="overline mb-5">03 — Our impact</div>
+            <div className="overline mb-5">03 — Expected impact</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Wondering why we <em className="not-italic text-[hsl(11_41%_42%)]">do what we do</em>?
+              Translating research into <em className="not-italic text-[hsl(195_60%_38%)]">measurable action</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-6 lg:pl-10 self-end">
             <p className="text-foreground/70 text-base md:text-lg leading-relaxed">
-              Here are some long-lasting impacts and ripple effects of our
-              programs — measured carefully, reported openly, and shared back
-              to the communities first.
+              SCAI aims to deliver significant, lasting impacts aligned with the
+              SDGs by translating research, advocacy, and public-policy support
+              into concrete, measurable action — to harness climate-smart
+              action across Africa.
             </p>
           </div>
         </div>
 
-        {/* Metrics row */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-px bg-border rounded-3xl overflow-hidden border border-border">
-          {IMPACT_METRICS.map((m, i) => (
-            <motion.div
-              key={m.label}
-              data-testid={`impact-metric-${i}`}
-              initial={{ opacity: 0, y: 14 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.45, delay: i * 0.06 }}
-              className="bg-card p-7 md:p-8"
-            >
-              <div className="font-display text-4xl md:text-5xl text-[hsl(106_23%_28%)] tracking-tight">
-                {m.value}
-              </div>
-              <div className="mt-3 text-xs uppercase tracking-[0.18em] text-foreground/60">
-                {m.label}
-              </div>
-            </motion.div>
-          ))}
-        </div>
-
-        {/* Outcomes */}
-        <div className="mt-16 grid grid-cols-12 gap-6 lg:gap-8">
-          {IMPACT_OUTCOMES.map((o, i) => (
-            <motion.div
-              key={o.title}
-              data-testid={`impact-outcome-${i}`}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.55, delay: i * 0.08 }}
-              className="col-span-12 md:col-span-4 bg-card border border-black/5 rounded-2xl p-8 hover:-translate-y-1 transition-transform"
-            >
-              <div className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-[hsl(106_23%_33%)] text-primary-foreground mb-5">
-                <TrendingUp className="w-4 h-4" strokeWidth={1.5} />
-              </div>
-              <h3 className="font-display text-2xl tracking-tight">
-                {o.title}
-              </h3>
-              <p className="mt-3 text-foreground/70 leading-relaxed">{o.body}</p>
-            </motion.div>
-          ))}
+        <div className="grid grid-cols-12 gap-5 lg:gap-6">
+          {IMPACT_OUTCOMES.map((o, i) => {
+            const Icon = ICONS[i] || Microscope;
+            return (
+              <motion.div
+                key={o.title}
+                data-testid={`impact-outcome-${i}`}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.55, delay: i * 0.08 }}
+                className="col-span-12 sm:col-span-6 lg:col-span-3 bg-card border border-black/5 rounded-2xl p-7 md:p-8 hover:-translate-y-1 transition-transform"
+              >
+                <div className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-[hsl(170_50%_28%)] text-primary-foreground mb-5">
+                  <Icon className="w-5 h-5" strokeWidth={1.5} />
+                </div>
+                <div className="font-display text-2xl tracking-tight leading-tight">
+                  {o.title}
+                </div>
+                <p className="mt-3 text-foreground/70 leading-relaxed text-sm md:text-base">
+                  {o.body}
+                </p>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>

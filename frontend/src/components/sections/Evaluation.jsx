@@ -14,7 +14,7 @@ export default function Evaluation() {
           <div className="col-span-12 lg:col-span-6">
             <div className="overline mb-5">06 — Evaluation</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Honesty as <em className="not-italic text-[hsl(11_41%_42%)]">infrastructure</em>.
+              Measure, learn, <em className="not-italic text-[hsl(195_60%_38%)]">improve</em>.
             </h2>
           </div>
           <div className="col-span-12 lg:col-span-6 lg:pl-10 self-end">
@@ -36,7 +36,7 @@ export default function Evaluation() {
               className="col-span-12 sm:col-span-6 lg:col-span-3 bg-card border border-black/5 rounded-2xl p-7 hover:-translate-y-1 transition-transform"
             >
               <CheckCircle2
-                className="w-6 h-6 text-[hsl(106_23%_33%)]"
+                className="w-6 h-6 text-[hsl(170_50%_28%)]"
                 strokeWidth={1.5}
               />
               <h3 className="mt-5 font-display text-xl md:text-2xl tracking-tight">
@@ -53,11 +53,12 @@ export default function Evaluation() {
           <div className="col-span-12 md:col-span-8">
             <div className="overline mb-2">Public learning</div>
             <h3 className="font-display text-2xl md:text-3xl tracking-tight">
-              Annual evaluation report — published every March.
+              Independent audits & external evaluations.
             </h3>
             <p className="mt-2 text-foreground/65 max-w-xl">
-              The good, the difficult, and what we got wrong. We publish the
-              full report (and the data behind it) before any donor sees it.
+              For every multi-year program. With after-action reviews, annual
+              learning briefs, and course corrections approved by steering
+              committees.
             </p>
           </div>
           <div className="col-span-12 md:col-span-4 md:text-right">

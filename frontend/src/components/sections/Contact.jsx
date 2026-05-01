@@ -72,7 +72,7 @@ export default function Contact() {
           <div className="col-span-12 lg:col-span-5">
             <div className="overline mb-5">09 — Contact</div>
             <h2 className="font-display text-4xl sm:text-5xl lg:text-6xl leading-[1.05] tracking-tight">
-              Start a <em className="not-italic text-[hsl(11_41%_42%)]">conversation</em>.
+              Start a <em className="not-italic text-[hsl(195_60%_38%)]">conversation</em>.
             </h2>
             <p className="mt-6 text-base md:text-lg text-foreground/70 leading-relaxed max-w-md">
               Whether you'd like to collaborate, fund a program, request a
@@ -82,35 +82,35 @@ export default function Contact() {
 
             <div className="mt-10 space-y-5">
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-[hsl(106_23%_33%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[hsl(170_50%_28%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
                   <Mail className="w-4 h-4" strokeWidth={1.5} />
                 </div>
                 <div>
-                  <div className="overline text-[hsl(11_41%_42%)] mb-1">Email</div>
+                  <div className="overline text-[hsl(195_60%_38%)] mb-1">Email</div>
                   <a
                     href={`mailto:${ORG.email}`}
                     data-testid="contact-info-email"
-                    className="text-foreground hover:text-[hsl(11_41%_42%)] transition-colors"
+                    className="text-foreground hover:text-[hsl(195_60%_38%)] transition-colors"
                   >
                     {ORG.email}
                   </a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-[hsl(106_23%_33%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[hsl(170_50%_28%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
                   <Phone className="w-4 h-4" strokeWidth={1.5} />
                 </div>
                 <div>
-                  <div className="overline text-[hsl(11_41%_42%)] mb-1">Phone</div>
+                  <div className="overline text-[hsl(195_60%_38%)] mb-1">Phone</div>
                   <span data-testid="contact-info-phone">{ORG.phone}</span>
                 </div>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-xl bg-[hsl(106_23%_33%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-[hsl(170_50%_28%)] text-primary-foreground inline-flex items-center justify-center shrink-0">
                   <MapPin className="w-4 h-4" strokeWidth={1.5} />
                 </div>
                 <div>
-                  <div className="overline text-[hsl(11_41%_42%)] mb-1">Office</div>
+                  <div className="overline text-[hsl(195_60%_38%)] mb-1">Office</div>
                   <span data-testid="contact-info-address">{ORG.address}</span>
                 </div>
               </div>
@@ -132,9 +132,9 @@ export default function Contact() {
               {success && (
                 <div
                   data-testid="contact-success-message"
-                  className="mb-6 flex items-start gap-3 p-4 rounded-2xl bg-[hsl(106_23%_33%/0.08)] border border-[hsl(106_23%_33%/0.15)]"
+                  className="mb-6 flex items-start gap-3 p-4 rounded-2xl bg-[hsl(170_50%_28%/0.08)] border border-[hsl(170_50%_28%/0.15)]"
                 >
-                  <CheckCircle2 className="w-5 h-5 mt-0.5 text-[hsl(106_23%_33%)]" />
+                  <CheckCircle2 className="w-5 h-5 mt-0.5 text-[hsl(170_50%_28%)]" />
                   <div>
                     <div className="font-medium">Message sent.</div>
                     <div className="text-sm text-foreground/65">
@@ -148,7 +148,7 @@ export default function Contact() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                 <div>
                   <Label htmlFor="name" className="mb-2 block text-sm">
-                    Name <span className="text-[hsl(11_41%_42%)]">*</span>
+                    Name <span className="text-[hsl(195_60%_38%)]">*</span>
                   </Label>
                   <Input
                     id="name"
@@ -162,7 +162,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <Label htmlFor="email" className="mb-2 block text-sm">
-                    Email <span className="text-[hsl(11_41%_42%)]">*</span>
+                    Email <span className="text-[hsl(195_60%_38%)]">*</span>
                   </Label>
                   <Input
                     id="email"
@@ -219,7 +219,7 @@ export default function Contact() {
 
               <div className="mt-5">
                 <Label htmlFor="subject" className="mb-2 block text-sm">
-                  Subject <span className="text-[hsl(11_41%_42%)]">*</span>
+                  Subject <span className="text-[hsl(195_60%_38%)]">*</span>
                 </Label>
                 <Input
                   id="subject"
@@ -234,7 +234,7 @@ export default function Contact() {
 
               <div className="mt-5">
                 <Label htmlFor="message" className="mb-2 block text-sm">
-                  Message <span className="text-[hsl(11_41%_42%)]">*</span>
+                  Message <span className="text-[hsl(195_60%_38%)]">*</span>
                 </Label>
                 <Textarea
                   id="message"
