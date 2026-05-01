@@ -264,55 +264,66 @@ export const PARTNERS = [
   { name: "Software developers, data-platform providers & content creators", type: "Tech & EdTech partners" },
 ];
 
-// Team placeholders — replace with real SCAI staff when provided
+// Team — led by the Executive Director (profile provided). Other roles are
+// placeholders to be replaced as SCAI shares additional staff profiles.
 export const TEAM = [
   {
-    name: "Executive Director",
-    role: "Office of the Executive Director",
+    name: "Nuushuun Archie Gboe",
+    role: "Executive Director · Lead Environmental Research Scientist",
     bio:
-      "Leads SCAI's strategic direction across policy, programs, and partnerships — championing evidence-based climate action across the African continent.",
-    image:
-      "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+      "Civil and environmental engineer and doctoral research fellow with 8+ years across infrastructure, life-cycle assessment, circular-economy modelling, environmental compliance, and climate-resilient infrastructure. Currently pursuing a PhD in Environmental Engineering at Vilnius Gediminas Technical University, Lithuania. Author and co-author of peer-reviewed work on sustainable acoustic materials, agricultural waste valorisation, LCA, and pollution reduction. At SCAI, he leads the organisation's work in evidence-based climate policy, MRV, institutional capacity, youth climate literacy, circular economy, and practical sustainability solutions for Africa.",
+    image: "/assets/team-archie-gboe.jpg",
+    credentials: [
+      "PhD Researcher, Environmental Engineering — Vilnius Gediminas Technical University",
+      "MEngSc, Environmental Engineering — Vilnius Gediminas Technical University",
+      "Joint MEng, Innovative Road & Bridge Engineering — Riga Technical University & VGTU",
+      "BSc, Civil Engineering — Stella Maris Polytechnic University, Liberia",
+    ],
   },
   {
     name: "Director, Policy & MRV",
     role: "Policy advisory & framework development",
     bio:
-      "Heads SCAI's policy advisory work, including national and local climate strategies, sector standards, and measurement, reporting, and verification systems.",
+      "Heads SCAI's policy advisory work, including national and local climate strategies, sector standards, and measurement, reporting, and verification systems. Profile coming soon.",
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    placeholder: true,
   },
   {
     name: "Director, Programs",
     role: "Stakeholder engagement & community training",
     bio:
-      "Leads field implementation across SCAI's programs — co-design workshops with ministries, counties, private sector, CSOs, and traditional leaders.",
+      "Leads field implementation across SCAI's programs — co-design workshops with ministries, counties, private sector, CSOs, and traditional leaders. Profile coming soon.",
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    placeholder: true,
   },
   {
     name: "Head of Youth & EdTech",
     role: "Youth climate literacy & EdTech",
     bio:
-      "Builds SCAI's youth climate-learning gaming platform and the school-based programs around it — multilingual and curriculum-aligned.",
+      "Builds SCAI's youth climate-learning gaming platform and the school-based programs around it — multilingual and curriculum-aligned. Profile coming soon.",
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    placeholder: true,
   },
   {
     name: "Head of Capacity & Industry",
     role: "Capacity building for institutions & industry",
     bio:
-      "Designs and delivers Training-of-Trainers (ToT) programs and industrial decarbonization coaching with regulators and industry partners.",
+      "Designs and delivers Training-of-Trainers (ToT) programs and industrial decarbonization coaching with regulators and industry partners. Profile coming soon.",
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    placeholder: true,
   },
   {
     name: "Head of Monitoring & Evaluation",
     role: "Evaluation & accountability",
     bio:
-      "Owns SCAI's evaluation framework: baseline-midline-endline design, KPIs across policy, climate, water, agriculture, inclusion, and education.",
+      "Owns SCAI's evaluation framework: baseline-midline-endline design, KPIs across policy, climate, water, agriculture, inclusion, and education. Profile coming soon.",
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    placeholder: true,
   },
 ];
 
