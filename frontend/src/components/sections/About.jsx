@@ -18,7 +18,7 @@ export default function About() {
             <div className="mt-8 rounded-3xl overflow-hidden border border-black/5">
               <img
                 src={IMAGES.about}
-                alt="Macro view of roots in soil"
+                alt="SCAI team in a co-design session with ministry and community partners"
                 className="w-full h-72 lg:h-96 object-cover"
                 loading="lazy"
               />

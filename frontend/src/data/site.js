@@ -328,14 +328,9 @@ export const TEAM = [
 ];
 
 export const IMAGES = {
-  hero:
-    "https://images.unsplash.com/photo-1697782590575-419b95a52325?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzl8MHwxfHNlYXJjaHwxfHxzdXN0YWluYWJsZSUyMGFncmljdWx0dXJlJTIwZmllbGR8ZW58MHx8fHwxNzc3NjQxNzI4fDA&ixlib=rb-4.1.0&q=85",
-  about:
-    "https://images.unsplash.com/photo-1758702114010-dfb422534498?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwxfHxuYXR1cmUlMjByb290cyUyMHNvaWwlMjBtYWNyb3xlbnwwfHx8fDE3Nzc2NDE3Mjh8MA&ixlib=rb-4.1.0&q=85",
-  capacity:
-    "https://images.unsplash.com/photo-1774128956215-0f3f4fd33f5d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MDZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjByZXNlYXJjaCUyMGZhY2lsaXR5JTIwbmF0dXJlfGVufDB8fHx8MTc3NzY0MTcyOHww&ixlib=rb-4.1.0&q=85",
-  activities1:
-    "https://images.unsplash.com/photo-1726430957918-c408f6bcc9de?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHw0fHxyZXNlYXJjaGVycyUyMHdvcmtpbmclMjBmaWVsZHxlbnwwfHx8fDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
-  activities2:
-    "https://images.unsplash.com/photo-1630161647092-67d80215f272?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxyZXNlYXJjaGVycyUyMHdvcmtpbmclMjBmaWVsZHxlbnwwfHx8fDE3Nzc2NDE3MTB8MA&ixlib=rb-4.1.0&q=85",
+  hero: "/assets/hero-collage.png",
+  about: "/assets/about-team.png",
+  capacity: "/assets/capacity-mrv.png",
+  activities1: "/assets/activities-field.png",
+  activities2: "/assets/implementation-field.png",
 };

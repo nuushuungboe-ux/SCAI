@@ -89,20 +89,20 @@ export default function Hero() {
           transition={{ duration: 0.9, delay: 0.1 }}
           className="col-span-12 lg:col-span-5 relative"
         >
-          <div className="relative rounded-[2rem] overflow-hidden aspect-[4/5] max-h-[80vh] shadow-[0_30px_80px_-20px_rgba(40,60,30,0.25)] border border-black/5">
+          <div className="relative rounded-[2rem] overflow-hidden aspect-square max-h-[80vh] shadow-[0_30px_80px_-20px_rgba(15,40,40,0.25)] border border-black/5">
             <img
               src={IMAGES.hero}
-              alt="Sustainable agriculture field with green crop rows"
+              alt="SCAI programs across Africa — classrooms, communities, and infrastructure"
               className="w-full h-full object-cover"
               loading="eager"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 text-primary-foreground">
               <div className="overline text-primary-foreground/80 mb-2">
-                Programs · Pan-African
+                Programs in motion · Pan-African
               </div>
               <div className="font-display text-2xl leading-tight">
-                Pilot circular-economy and climate-smart agriculture sites in motion.
+                Classrooms, communities, and infrastructure — one climate agenda.
               </div>
             </div>
           </div>

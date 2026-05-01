@@ -56,7 +56,7 @@ export default function Implementation() {
           <div className="col-span-12 md:col-span-5 rounded-3xl overflow-hidden border border-white/10">
             <img
               src={IMAGES.activities2}
-              alt="Researchers in the field"
+              alt="SCAI implementation site — policy, infrastructure, and community action together"
               className="w-full h-72 md:h-80 object-cover"
               loading="lazy"
             />

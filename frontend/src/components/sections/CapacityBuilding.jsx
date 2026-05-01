@@ -35,7 +35,7 @@ export default function CapacityBuilding() {
           <div className="col-span-12 lg:col-span-5 rounded-3xl overflow-hidden border border-black/5 self-start">
             <img
               src={IMAGES.capacity}
-              alt="Modern research facility integrated with nature"
+              alt="SCAI boardroom reviewing MRV dashboards and climate-data analytics"
               className="w-full h-[28rem] lg:h-[36rem] object-cover"
               loading="lazy"
             />
