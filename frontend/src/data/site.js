@@ -269,7 +269,7 @@ export const PARTNERS = [
 export const TEAM = [
   {
     name: "Nuushuun Archie Gboe",
-    role: "Executive Director · Lead Environmental Research Scientist",
+    role: "Executive Director · Lead Environmental Scientist",
     bio:
       "Civil and environmental engineer and doctoral research fellow with 8+ years across infrastructure, life-cycle assessment, circular-economy modelling, environmental compliance, and climate-resilient infrastructure. Currently pursuing a PhD in Environmental Engineering at Vilnius Gediminas Technical University, Lithuania. Author and co-author of peer-reviewed work on sustainable acoustic materials, agricultural waste valorisation, LCA, and pollution reduction. At SCAI, he leads the organisation's work in evidence-based climate policy, MRV, institutional capacity, youth climate literacy, circular economy, and practical sustainability solutions for Africa.",
     image: "/assets/team-archie-gboe.jpg",
