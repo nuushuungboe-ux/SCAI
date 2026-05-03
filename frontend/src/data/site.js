@@ -319,6 +319,20 @@ export const TEAM = [
     ],
   },
   {
+    name: "Alvin Weagar Yelloway",
+    role: "Legal, Governance & Policy Advisor",
+    bio:
+      "Lawyer, project management specialist, and governance professional with experience in legal advisory work, compliance, labour relations, rule of law, and institutional governance. His professional background includes contract review, legal opinion preparation, staff compliance training, and support for governance systems that strengthen accountability and sound institutional practice. He brings strong experience in democracy, rights, and governance work, with additional training in Applied Political Economy Analysis, Thinking and Working Politically, and Evidence to Action in Democracy, Rights, and Governance. At SCAI, Alvin supports legal, governance, and policy functions — advising on institutional frameworks, partnership arrangements, compliance safeguards, public-sector engagement, and policy review processes — strengthening SCAI's ability to work with governments, civil society, development partners, and communities to advance transparent, inclusive, and practical climate action across Africa.",
+    image: "/assets/team-alvin-yelloway.jpg",
+    credentials: [
+      "Lawyer & Project Management Specialist",
+      "Training: Applied Political Economy Analysis (APEA)",
+      "Training: Thinking and Working Politically (TWP)",
+      "Training: Evidence to Action in Democracy, Rights, and Governance",
+      "Specialisations: legal advisory, contract review, legal opinion preparation, compliance, labour relations, rule of law, institutional governance, public-sector engagement, and policy review",
+    ],
+  },
+  {
     name: "Director, Policy & MRV",
     role: "Policy advisory & framework development",
     bio:
