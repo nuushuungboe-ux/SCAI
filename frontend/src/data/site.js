@@ -293,6 +293,18 @@ export const TEAM = [
     ],
   },
   {
+    name: "Ben Grant",
+    role: "Sustainability & Carbon Management Lead",
+    bio:
+      "Environmental engineer and sustainability professional with experience in carbon footprint assessment, greenhouse-gas emission reduction planning, ESG sustainability, environmental systems management, sustainability reporting, and quality, health, safety, and environmental policy integration. His work focuses on helping organisations reduce environmental footprints through data-driven carbon management, sustainable operations, environmental policy development, and practical decarbonisation strategies. At SCAI, Ben supports sustainability reporting, carbon management, GHG mitigation, ESG strategy, and institutional decarbonisation programmes — strengthening SCAI's work in evidence-driven climate action, MRV systems, institutional capacity building, and practical sustainability solutions for Africa.",
+    image: "/assets/team-ben-grant.jpg",
+    credentials: [
+      "MEng, Environmental Engineering & Management — Tallinn University of Technology, Estonia",
+      "BEng, Petroleum Geology — Ivano-Frankivsk National University of Oil and Gas, Ukraine",
+      "Specialisations: EIA, environmental & health policies, carbon-footprint data collection and calculation, ESG reporting, CSR, GRI, EcoVadis sustainability systems, sustainable production, audits and assessments",
+    ],
+  },
+  {
     name: "Director, Policy & MRV",
     role: "Policy advisory & framework development",
     bio:
