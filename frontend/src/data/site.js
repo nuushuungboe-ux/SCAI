@@ -310,8 +310,7 @@ export const TEAM = [
     role: "Community Engagement & Institutional Partnerships Lead",
     bio:
       "Development management professional, lecturer, and regional programme coordinator with extensive experience in community engagement, institutional coordination, project management, public outreach, training, peace-building, mediation, human-rights awareness, access to justice, and stakeholder relations. His work has focused on strengthening local institutions, improving community access to services, supporting public awareness, and building structures for dialogue, redress, and sustainable community participation. At SCAI, John supports community engagement, institutional partnerships, stakeholder coordination, training, and local outreach programmes — drawing on his regional coordination across Bong, Nimba, Lofa, Grand Gedeh, Sinoe, Grand Kru, River Gee, and Maryland counties to strengthen SCAI's work in inclusive climate action, community-based training, local ownership, and institutional capacity building.",
-    image:
-      "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
+    image: "/assets/team-john-luckie.jpg",
     credentials: [
       "MPhil, Development Management — University for Development Studies, Ghana",
       "BSc, Integrated Development (minor in Management) — Cuttington University, Liberia",
