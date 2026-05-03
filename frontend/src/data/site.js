@@ -278,6 +278,7 @@ export const TEAM = [
       "MEngSc, Environmental Engineering — Vilnius Gediminas Technical University",
       "Joint MEng, Innovative Road & Bridge Engineering — Riga Technical University & VGTU",
       "BSc, Civil Engineering — Stella Maris Polytechnic University, Liberia",
+      "Specialisations: infrastructure development, environmental systems analysis, life-cycle assessment, EIA, circular-economy modelling, environmental compliance, climate-resilient infrastructure, sustainable materials, waste recycling, evidence-based climate policy, MRV systems, and institutional capacity building",
     ],
   },
   {
