@@ -68,8 +68,8 @@ function FeaturedCard({ member, index, idx }) {
 }
 
 export default function Team() {
-  const featured = TEAM.filter((m) => m.credentials && !m.placeholder);
-  const placeholders = TEAM.filter((m) => !m.credentials || m.placeholder);
+  const featured = TEAM.filter((m) => m.credentials && !m.placeholder && !m.hidden);
+  const placeholders = TEAM.filter((m) => (!m.credentials || m.placeholder) && !m.hidden);
 
   return (
     <section

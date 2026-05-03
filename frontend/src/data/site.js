@@ -326,6 +326,7 @@ export const TEAM = [
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
     placeholder: true,
+    hidden: true,
   },
   {
     name: "Director, Programs",
@@ -335,6 +336,7 @@ export const TEAM = [
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
     placeholder: true,
+    hidden: true,
   },
   {
     name: "Head of Youth & EdTech",
@@ -344,6 +346,7 @@ export const TEAM = [
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
     placeholder: true,
+    hidden: true,
   },
   {
     name: "Head of Capacity & Industry",
@@ -353,6 +356,7 @@ export const TEAM = [
     image:
       "https://images.unsplash.com/photo-1656313815939-6373a497bbf2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
     placeholder: true,
+    hidden: true,
   },
   {
     name: "Head of Monitoring & Evaluation",
@@ -362,6 +366,7 @@ export const TEAM = [
     image:
       "https://images.unsplash.com/photo-1758518731468-98e90ffd7430?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwzfHxkaXZlcnNlJTIwcHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc3NjQxNzEwfDA&ixlib=rb-4.1.0&q=85",
     placeholder: true,
+    hidden: true,
   },
 ];
 
