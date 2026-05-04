@@ -5,10 +5,10 @@ export const ORG = {
   tagline: "Evidence-driven policy · Inclusive action · Climate resilient Africa",
   headline: "Practical climate action across Africa.",
   founded: 2021,
-  hq: "Africa",
-  email: "info@scai.africa",
+  hq: "Paynesville, Liberia",
+  email: "info@scaiafrica.org",
   phone: "+231 777 873 444",
-  address: "Pan-African operations · HQ in Africa",
+  address: "Duport Road, Cowfield Block 2, Paynesville, Liberia",
   donateUrl: "#donate",
   logo: "/assets/scai-logo.png",
   socials: {

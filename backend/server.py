@@ -118,8 +118,8 @@ async def org_info():
         "tagline": "Evidence-driven policy · Inclusive action · Climate resilient Africa",
         "headline": "Practical climate action across Africa.",
         "founded": 2021,
-        "headquarters": "Africa",
-        "email": "info@scai.africa",
+        "headquarters": "Paynesville, Liberia",
+        "email": "info@scaiafrica.org",
         "phone": "+231 777 873 444",
     }
 
