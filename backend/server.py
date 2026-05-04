@@ -120,7 +120,7 @@ async def org_info():
         "founded": 2021,
         "headquarters": "Africa",
         "email": "info@scai.africa",
-        "phone": "+233 30 290 1010",
+        "phone": "+231 777 873 444",
     }
 
 

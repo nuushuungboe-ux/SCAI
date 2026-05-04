@@ -7,7 +7,7 @@ export const ORG = {
   founded: 2021,
   hq: "Africa",
   email: "info@scai.africa",
-  phone: "+233 30 290 1010",
+  phone: "+231 777 873 444",
   address: "Pan-African operations · HQ in Africa",
   donateUrl: "#donate",
   logo: "/assets/scai-logo.png",
